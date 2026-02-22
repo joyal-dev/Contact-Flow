@@ -1,0 +1,323 @@
+/* ── Base ── */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f0f4f8;
+    margin: 0;
+    padding: 0;
+    color: #1e293b;
+}
+
+/* ── Header ── */
+header {
+    background: #1e3a8a;
+    color: white;
+    padding: 16px 24px;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    flex: 1;
+    margin: 0;
+    font-size: 1.4rem;
+    letter-spacing: 0.5px;
+}
+
+header input,
+header select {
+    width: 220px;
+    height: 40px;
+    padding: 0 12px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.15) !important;
+    color: white !important;
+    font-size: 0.9rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+header input::placeholder {
+    color: #ffffff;
+    opacity: 1;
+}
+
+header input:focus,
+header select:focus {
+    border-color: rgba(255, 255, 255, 0.8);
+    background: rgba(255, 255, 255, 0.25);
+}
+
+header select option {
+    color: #1e293b;
+    background: white;
+}
+
+/* ── Sections ── */
+.form-section,
+.contacts-section,
+.category-section {
+    padding: 24px 28px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.form-section h2,
+.contacts-section h2,
+.category-section h2 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #1e3a8a;
+    margin-bottom: 14px;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 6px;
+}
+
+/* ── Form Grid ── */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.form-grid textarea {
+    grid-column: 1 / -1;
+    /* full width */
+}
+
+/* ── Inputs — Standard Size ── */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    height: 42px;
+    padding: 0 14px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 0.9rem;
+    font-family: inherit;
+    background: #fff;
+    color: #1e293b;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+textarea {
+    height: 88px;
+    padding: 10px 14px;
+    resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* ── Category input row ── */
+.category-input-row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.category-input-row input {
+    flex: 1;
+    max-width: 320px;
+}
+
+/* ── Category tag list ── */
+.category-tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.category-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #e0e7ff;
+    color: #1e3a8a;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.82rem;
+    font-weight: 500;
+}
+
+.category-chip button {
+    background: none;
+    border: none;
+    color: #94a3b8;
+    cursor: pointer;
+    font-size: 14px;
+    line-height: 1;
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+.category-chip button:hover {
+    color: #ef4444;
+    background: none;
+}
+
+/* ── Buttons ── */
+.btn {
+    height: 42px;
+    padding: 0 22px;
+    border: none;
+    border-radius: 7px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, opacity 0.2s;
+    white-space: nowrap;
+}
+
+.btn-primary {
+    background: #2563eb;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #1d4ed8;
+}
+
+.btn-secondary {
+    background: #e2e8f0;
+    color: #334155;
+}
+
+.btn-secondary:hover {
+    background: #cbd5e1;
+}
+
+.btn-danger {
+    background: #ef4444;
+    color: white;
+}
+
+.btn-danger:hover {
+    background: #dc2626;
+}
+
+.btn-sm {
+    height: 34px;
+    padding: 0 14px;
+    font-size: 0.82rem;
+}
+
+/* ── Contact Cards ── */
+.contact-card {
+    background: white;
+    padding: 18px 20px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.contact-card h3 {
+    margin: 0 0 10px;
+    font-size: 1.05rem;
+    color: #1e3a8a;
+}
+
+.contact-card p {
+    margin: 4px 0;
+    font-size: 0.9rem;
+}
+
+.contact-card h4 {
+    margin: 12px 0 6px;
+    font-size: 0.9rem;
+    color: #64748b;
+}
+
+.contact-card ul {
+    margin: 0 0 10px;
+    padding-left: 18px;
+    font-size: 0.88rem;
+    color: #475569;
+}
+
+.card-interaction-row {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+
+.card-interaction-row input {
+    flex: 1;
+    min-width: 160px;
+    max-width: 360px;
+}
+
+.card-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+
+/* ── Tag badge ── */
+.tag {
+    background: #e0e7ff;
+    color: #1e3a8a;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 0.78rem;
+    font-weight: 500;
+}
+
+/* ── Delete Confirmation Modal ── */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    backdrop-filter: blur(2px);
+}
+
+.modal-box {
+    background: white;
+    border-radius: 12px;
+    padding: 30px 28px 24px;
+    max-width: 380px;
+    width: 90%;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.modal-message {
+    font-size: 0.95rem;
+    color: #334155;
+    margin: 0 0 22px;
+    line-height: 1.5;
+}
+
+.modal-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
